@@ -15,7 +15,7 @@ export function StyleguidePage() {
         <h1>H1 Header 36px</h1>
         <h2>H2 Header 24px</h2>
         <h3>H3 Header 20px</h3>
-        <h4>H4 Headeer 16px</h4>
+        <h4>H4 Header 16px</h4>
         <h5>H5 Header 14px</h5>
         <p>
           Paragraph 16px{" "}

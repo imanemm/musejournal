@@ -57,7 +57,7 @@ export function StyleguidePage() {
               className="text-text-muted"
             />
             <input
-              className="input-primary"
+              className="input-primary pl-12"
               type="text"
               placeholder="Search..."
             />

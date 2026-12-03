@@ -8,9 +8,10 @@
 }
 
 /* ---------- Semantic colours: LIGHT ---------- */
+:root,
 .dark .card,
 .dark .card-primary {
-  --bg: #f4fbf7;
+  --bg: #e8f8ef;
   --surface: var(--mj-gray);
   --surface-muted: var(--mj-white);
   --text: var(--mj-navy);
